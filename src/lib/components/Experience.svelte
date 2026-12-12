@@ -10,6 +10,7 @@
 		lead: string;
 		title?: string;
 		body: string;
+		note?: string;
 		href?: string;
 		linkLabel?: string;
 		token?: boolean;
@@ -31,8 +32,9 @@
 		},
 		{
 			tag: '03 / CYBERSECURITY_UWC',
-			lead: 'Mentorship',
-			body: 'Currently mentoring cybersecurity teams at UWC (2024, 2026). Represented UWC as a SANReN finalist in 2023, and secured 1st place in 2025.'
+			lead: 'CTF',
+			body: 'Represented UWC in the SANReN Cybersecurity Challenge as a finalist (2023, 2025) and mentor (2024, 2026).',
+			note: 'Placed 1st in 2025 and 2nd in 2026.'
 		}
 	];
 </script>
@@ -51,6 +53,11 @@
 			{:else}
 				<p class="mt-1 text-[13px] leading-relaxed text-ink">
 					<span class="font-bold uppercase">{entry.lead}</span>: {entry.body}
+				</p>
+			{/if}
+			{#if entry.note}
+				<p class="mt-2 text-[13px] leading-relaxed text-ink">
+					{entry.note}
 				</p>
 			{/if}
 			{#if entry.token}
